@@ -88,7 +88,7 @@ priv fn mouth_k(s: State) -> f32 { if s.near { 1.0 } else if s.settings.tilt { s
 priv fn card_w(p: Phase) -> f32 { if p is .Picking | .PickingTask { PANEL_W } else { CARD_W } }
 
 /// Size of the transparent window every shape fits in, with room for the bounce.
-pub fn stage_size(g: Geometry) -> ui.app.Size { ui.app.Size { w: PANEL_W + 2.0 * FLARE + 24.0, h: g.notch_h + TALK_MAX + 20.0 } }
+pub fn stage_size(g: Geometry) -> ui.Size { ui.Size { w: PANEL_W + 2.0 * FLARE + 24.0, h: g.notch_h + TALK_MAX + 20.0 } }
 
 // ---------------------------------------------------------------- root
 
