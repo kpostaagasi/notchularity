@@ -10,7 +10,7 @@ If a window seems lost, open the notch, choose Settings and then Quit BloodyNotc
 
 ## Change the code
 
-You need an Apple silicon Mac on macOS 15 or later, [Blood](https://github.com/anomalyco/blood) 0.0.25 and the Xcode Command Line Tools.
+You need an Apple silicon Mac on macOS 15 or later, [Blood](https://github.com/anomalyco/blood) 0.0.30 and the Xcode Command Line Tools.
 
 ```sh
 blood pkg fetch
